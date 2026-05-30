@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00602a;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1a7a3c;
+  --color-on-primary-container: #aaffb7;
+  --color-primary-fixed-dim: #7fda91;
+  --color-on-primary-fixed-variant: #005323;
+
+  --color-secondary: #745b00;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fdcc14;
+  --color-on-secondary-container: #6e5700;
+  --color-secondary-fixed: #ffe08b;
+  --color-on-secondary-fixed: #241a00;
+
+  --color-tertiary-fixed: #cceacd;
+  --color-on-tertiary-fixed: #07200e;
+
+  --color-surface: #fcf9f8;
+  --color-on-surface: #1c1b1b;
+  --color-surface-variant: #e5e2e1;
+  --color-on-surface-variant: #3f493f;
+  --color-surface-container: #f0edec;
+  --color-surface-container-lowest: #ffffff;
+
+  --color-background: #fcf9f8;
+  --color-on-background: #1c1b1b;
+
+  --color-outline-variant: #becabc;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+
+  --font-display-lg: var(--font-bebas-neue);
+  --font-headline-lg: var(--font-bebas-neue);
+  --font-headline-md: var(--font-bebas-neue);
+  --font-body-lg: var(--font-plus-jakarta-sans);
+  --font-body-md: var(--font-plus-jakarta-sans);
+  --font-label-lg: var(--font-plus-jakarta-sans);
+  --font-label-sm: var(--font-plus-jakarta-sans);
+
+  --spacing-xs: 4px;
+  --spacing-sm: 12px;
+  --spacing-md: 24px;
+  --spacing-lg: 40px;
+  --spacing-xl: 64px;
+  --spacing-base: 8px;
+  --spacing-margin-mobile: 16px;
+  --spacing-margin-desktop: 32px;
+  --spacing-gutter: 16px;
+}
+
+.lattice-pattern {
+  background-image: radial-gradient(#aaffb7 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.1;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(253, 204, 20, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(253, 204, 20, 0); }
+  100% { transform: scale(0.8); box-shadow: 0 0 0 0 rgba(253, 204, 20, 0); }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite;
+}
